@@ -54,7 +54,7 @@ Run `make` to see the menu of available commands:
 Add this import to any Dart file where you want to use configurable widgets:
 
 ```dart
-import 'package:mdev_widgets/mdev.dart';
+import 'package:mdev_widgets/mdev_shadow.dart';
 ```
 
 ## Configuration
