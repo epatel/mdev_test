@@ -1,4 +1,4 @@
-import 'package:mdev_widgets/mdev.dart';
+import 'package:mdev_widgets/mdev_shadow.dart';
 
 import 'init_mdev.dart';
 

@@ -157,7 +157,7 @@ packages:
     description:
       path: mdev_widgets
       ref: HEAD
-      resolved-ref: "962440eadede6b64619c4af807114a74ddb800d0"
+      resolved-ref: "7ed41af5013faeae4bb42b747a21737a7e9c5ee3"
       url: "https://github.com/epatel/mdev_widgets.git"
     source: git
     version: "0.1.0"
