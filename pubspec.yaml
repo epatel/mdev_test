@@ -35,6 +35,12 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
 
+  # MDev Widgets for dynamic widget configuration
+  mdev_widgets:
+    git:
+      url: https://github.com/epatel/mdev_widgets.git
+      path: mdev_widgets
+
 dev_dependencies:
   flutter_test:
     sdk: flutter

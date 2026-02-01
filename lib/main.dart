@@ -1,7 +1,15 @@
-import 'package:flutter/material.dart';
+import 'package:mdev_widgets/mdev.dart';
 
-void main() {
-  runApp(const MyApp());
+import 'init_mdev.dart';
+
+void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+
+  final setup = await initMdev();
+
+  runApp(setup.wrapApp(const MyApp()));
+
+  setup.connect();
 }
 
 class MyApp extends StatelessWidget {
@@ -104,7 +112,7 @@ class _MyHomePageState extends State<MyHomePage> {
           // wireframe for each widget.
           mainAxisAlignment: .center,
           children: [
-            const Text('You have pushed the button this many times:'),
+            Text('You have pushed the button this many times:'),
             Text(
               '$_counter',
               style: Theme.of(context).textTheme.headlineMedium,
