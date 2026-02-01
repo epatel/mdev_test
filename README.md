@@ -25,7 +25,7 @@ A Flutter project with [mdev_widgets](https://github.com/epatel/mdev_widgets) in
    make app      # Run Flutter app in Chrome
    ```
 
-3. Open the config dashboard:
+3. Open the config dashboard at http://localhost:8080 or run:
    ```bash
    make dashboard
    ```
@@ -48,6 +48,14 @@ Run `make` to see the menu of available commands:
 | `make stop-server` | Stop any running server |
 | `make dashboard` | Open the config dashboard |
 | `make venv` | Setup Python virtual environment |
+
+## Usage
+
+Add this import to any Dart file where you want to use configurable widgets:
+
+```dart
+import 'package:mdev_widgets/mdev.dart';
+```
 
 ## Configuration
 
