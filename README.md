@@ -1,16 +1,58 @@
 # mdev_test
 
-A new Flutter project.
+A Flutter project with [mdev_widgets](https://github.com/epatel/mdev_widgets) integration for dynamic widget configuration.
+
+## Prerequisites
+
+- Flutter SDK
+- Python 3
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Install dependencies:
+   ```bash
+   make pub-get
+   ```
 
-A few resources to get you started if this is your first Flutter project:
+2. Run the app with the config server:
+   ```bash
+   make all
+   ```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+   Or run them separately:
+   ```bash
+   make server   # Run config server
+   make app      # Run Flutter app in Chrome
+   ```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+3. Open the config dashboard:
+   ```bash
+   make dashboard
+   ```
+
+## Available Commands
+
+Run `make` to see the menu of available commands:
+
+| Command | Description |
+|---------|-------------|
+| `make server` | Run the Python config server |
+| `make app` | Run the app in Chrome |
+| `make all` | Run server (background) and app |
+| `make analyze` | Analyze the project |
+| `make test` | Run Flutter tests |
+| `make test-server` | Run Python server tests |
+| `make build` | Build the app for web |
+| `make clean` | Clean build artifacts |
+| `make pub-get` | Get dependencies |
+| `make stop-server` | Stop any running server |
+| `make dashboard` | Open the config dashboard |
+| `make venv` | Setup Python virtual environment |
+
+## Configuration
+
+The `lib/init_mdev.dart` file registers configurable properties:
+
+- **Colors**: red, green, blue, purple, orange (with light/dark variants)
+- **Sizes**: spacing and padding (xs, sm, md, lg, xl), border radius (sm, md, lg)
+- **Text Styles**: heading and body styles
